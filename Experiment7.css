@@ -1,0 +1,30 @@
+div{
+    margin: auto;
+    max-width: 700px;
+    height: 170px;
+    border: 1px solid black;
+}
+header{
+    margin: 2px;
+    background-color: gainsboro;
+    height: 35px;
+    text-align: center;
+    line-height: 35px;
+}
+span{
+    color: red;
+}
+.main a{
+    display: inline-block;
+    background-color: aqua;
+    padding: 5px;
+    margin: 5px;
+    text-decoration: none;
+}
+.second a{
+    float: left;
+    background-color: greenyellow;
+    padding: 5px;
+    margin: 5px;
+    text-decoration: none;
+}
